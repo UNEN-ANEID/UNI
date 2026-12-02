@@ -1,6 +1,6 @@
 (function (root) {
   root.UNEN_FEED = {
-  "generatedAt": "2026-11-30T17:54:21Z",
+  "generatedAt": "2026-12-02T00:47:50Z",
   "rotationMs": 6000,
   "order": [
     "tt",
@@ -13,13 +13,13 @@
         "net": "tt",
         "cap": "Ver las ultimas publicaciones en TikTok",
         "url": "https://www.tiktok.com/@unen.industrial.uni/video/7705508120310680853",
-        "tm": "09/11/2026"
+        "tm": "11/11/2026"
       },
       {
         "net": "tt",
         "cap": "Ver las ultimas publicaciones en TikTok",
         "url": "https://www.tiktok.com/@unen.industrial.uni/video/7703025531133889812",
-        "tm": "09/11/2026"
+        "tm": "11/11/2026"
       },
       {
         "net": "tt",
@@ -31,7 +31,7 @@
         "net": "tt",
         "cap": "Ver las ultimas publicaciones en TikTok",
         "url": "https://www.tiktok.com/@unen.industrial.uni/video/7696735946338897173",
-        "tm": "31/10/2026"
+        "tm": "02/11/2026"
       }
     ],
     "ig": [
