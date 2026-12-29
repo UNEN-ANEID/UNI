@@ -1,6 +1,6 @@
 (function (root) {
   root.UNEN_FEED = {
-  "generatedAt": "2026-12-28T15:13:10Z",
+  "generatedAt": "2026-12-29T14:18:44Z",
   "rotationMs": 6000,
   "order": [
     "tt",
@@ -37,6 +37,13 @@
     "ig": [
       {
         "net": "ig",
+        "cap": "Bajo el cielo de Managua. “🇳🇮” (Nos sumamos a la tendencia) Celebramos con orgullo el talento, la innovación y el futuro de nuestra carrera. ⛓️🔩⚙️ Cada luz en lo alto representa el esfuerzo de nuestra",
+        "url": "https://www.instagram.com/p/DhgD897lhR-/",
+        "tm": "hace 20 h",
+        "img": "assets/posts/ig_DhgD897lhR-.jpg"
+      },
+      {
+        "net": "ig",
         "cap": "Inauguración de Campo en la Universidad Nacional de Ingeniería UNI, en el recinto Pedro Arauz le Campa Palacios, gracias a nuestro buen gobierno de reconciliación, por aya permitirnos una educación gr",
         "url": "https://www.instagram.com/p/Df_QCMuxhfH/",
         "tm": "21/11/2026",
@@ -55,13 +62,6 @@
         "url": "https://www.instagram.com/p/DfFBOaCxJEq/",
         "tm": "29/10/2026",
         "img": "assets/posts/ig_DfFBOaCxJEq.jpg"
-      },
-      {
-        "net": "ig",
-        "cap": "Feria Vocacional.",
-        "url": "https://www.instagram.com/p/DevVmXrjatR/",
-        "tm": "21/10/2026",
-        "img": "assets/posts/ig_DevVmXrjatR.jpg"
       }
     ],
     "fb": [
