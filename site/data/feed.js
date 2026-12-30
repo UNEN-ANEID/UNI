@@ -1,6 +1,6 @@
 (function (root) {
   root.UNEN_FEED = {
-  "generatedAt": "2026-12-29T14:18:44Z",
+  "generatedAt": "2026-12-30T13:28:29Z",
   "rotationMs": 6000,
   "order": [
     "tt",
@@ -39,7 +39,7 @@
         "net": "ig",
         "cap": "Bajo el cielo de Managua. “🇳🇮” (Nos sumamos a la tendencia) Celebramos con orgullo el talento, la innovación y el futuro de nuestra carrera. ⛓️🔩⚙️ Cada luz en lo alto representa el esfuerzo de nuestra",
         "url": "https://www.instagram.com/p/DhgD897lhR-/",
-        "tm": "hace 20 h",
+        "tm": "ayer",
         "img": "assets/posts/ig_DhgD897lhR-.jpg"
       },
       {
